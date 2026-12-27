@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carlosalves.tapi-carlos.workers.dev/sitemap.xml
