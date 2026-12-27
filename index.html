@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07131f">
+  <meta name="description" content="Painel de inteligência em cibersegurança: notícias e alertas de fontes confiáveis, em português, inglês e espanhol.">
+  <title>Carlos Alves | Cybersecurity Specialist</title>
+  <link rel="preconnect" href="https://api.rss2json.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Carlos Alves — Cybersecurity Specialist"><span class="brand-mark">CA</span><span>Carlos Alves<span class="brand-sub">Cybersecurity Specialist</span></span></a>
+    <nav aria-label="Main navigation"><a href="#about" data-i18n="navAbout">Sobre</a><a href="#feed" data-i18n="navLatest">Briefing</a><a href="#sources" data-i18n="navSources">Fontes</a></nav>
+    <label class="language"><span class="sr-only" data-i18n="language">Idioma</span><select id="language" aria-label="Language"><option value="pt-BR">PT · BR</option><option value="en-US">EN · US</option><option value="es-ES">ES · ES</option></select></label>
+  </header>
+  <main id="top">
+    <section class="hero profile-hero">
+      <div class="profile-copy"><div class="eyebrow"><span class="pulse"></span><span data-i18n="live">CYBERSECURITY · INFORMATION SECURITY</span></div><h1 data-i18n="headline">Carlos Alves<br><em>Cybersecurity Specialist</em></h1><p data-i18n="intro">Especialista em Segurança da Informação com mais de 10 anos de experiência. Protegendo sistemas, dados e serviços essenciais com rigor técnico e visão prática.</p><div class="profile-actions"><a class="primary-cta" href="https://www.linkedin.com/in/carlos--alves/" target="_blank" rel="noopener" data-i18n="linkedin">CONECTAR NO LINKEDIN ↗</a><a class="text-cta" href="#feed" data-i18n="explore">ACOMPANHAR O BRIEFING ↓</a></div><div class="profile-meta"><span>⌖ BRASÍLIA, BRASIL</span><span>GOVERNO DO DISTRITO FEDERAL</span></div></div>
+      <div class="portrait-frame"><div class="portrait-placeholder" id="portrait"><img class="profile-photo" src="carlos-alves.png" alt="Carlos Alves"><span class="portrait-caption" data-i18n="portraitCaption">CARLOS ALVES · LINKEDIN</span></div><div class="portrait-outline"></div><div class="portrait-badge"><span class="pulse small"></span><span data-i18n="available">SOC · INCIDENT RESPONSE<br>THREAT INTELLIGENCE</span></div></div>
+      <div class="hero-foot"><span data-i18n="focus">DEFESA CIBERNÉTICA · RESPOSTA A INCIDENTES · FORENSE DIGITAL</span><span>LINKEDIN / CARLOS--ALVES</span></div>
+    </section>
+    <section class="profile-highlights" id="about"><div class="highlight-intro"><div class="eyebrow muted" data-i18n="profileLabel">PERFIL PROFISSIONAL</div><h2 data-i18n="profileHeading">Experiência para proteger o que importa.</h2><p data-i18n="profileBody">Atuação em segurança da informação, investigação técnica e resposta a incidentes, com foco na proteção de ambientes e serviços públicos.</p></div><div class="highlight-grid"><article class="highlight"><span class="highlight-index">01 / EXPERTISE</span><h3 data-i18n="expertiseTitle">Segurança da Informação</h3><p data-i18n="expertiseText">Mais de uma década atuando em cibersegurança, análise de ameaças e proteção de sistemas.</p></article><article class="highlight"><span class="highlight-index">02 / RESPONSE</span><h3 data-i18n="responseTitle">Resposta a Incidentes</h3><p data-i18n="responseText">Formação especializada em tratamento de incidentes, análise forense e investigação de malware.</p></article><article class="highlight"><span class="highlight-index">03 / CERTIFICATIONS</span><h3 data-i18n="certTitle">Certificações técnicas</h3><p data-i18n="certText">NIC.br, Escola Superior de Redes, Clavis Segurança da Informação e CertiProf.</p></article><article class="highlight"><span class="highlight-index">04 / PUBLIC SERVICE</span><h3 data-i18n="publicTitle">Setor público</h3><p data-i18n="publicText">Atuação profissional vinculada ao Governo do Distrito Federal, em Brasília.</p></article></div></section>    <section class="feed-section" id="feed">
+      <div class="section-head"><div><div class="eyebrow muted" data-i18n="briefing">BRIEFING</div><h2 data-i18n="latest">Últimas notícias</h2></div><div class="updated"><span class="pulse small"></span><span id="updated-text" data-i18n="loading">Carregando feeds…</span><button id="refresh" title="Refresh" aria-label="Atualizar feeds">↻</button></div></div>
+      <div class="filters" id="filters" role="tablist" aria-label="News sources"></div>
+      <div class="feed-layout"><div id="stories" class="stories" aria-live="polite"></div><aside class="side-note"><span class="side-index">01 / 04</span><div class="side-line"></div><h3 data-i18n="signalTitle">Sinal sobre ruído.</h3><p data-i18n="signalText">Acompanhe reportagens, alertas de vulnerabilidade e orientações de resposta diretamente de quem está na linha de frente.</p><a href="#sources" data-i18n="viewSources">VER FONTES ↗</a><div class="side-foot">STAY CURIOUS.<br>STAY SECURE.</div></aside></div>
+      <p class="feed-note" data-i18n="feedNote">As manchetes e links são fornecidos pelas fontes originais. A atualização pode levar alguns instantes.</p>
+    </section>
+    <section class="sources-section" id="sources"><div class="sources-title"><div class="eyebrow muted" data-i18n="network">REDE DE INTELIGÊNCIA</div><h2 data-i18n="sourcesTitle">Fontes que acompanhamos.</h2><p data-i18n="sourcesIntro">Uma combinação de jornalismo especializado e alertas oficiais.</p></div><div id="source-list" class="source-list"></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">CA</span><span>Carlos Alves<span class="brand-sub">Cybersecurity Specialist</span></span></a><span data-i18n="footer">Feito para quem protege o que importa.</span><a href="#top" class="back-top" data-i18n="backTop">VOLTAR AO TOPO ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
